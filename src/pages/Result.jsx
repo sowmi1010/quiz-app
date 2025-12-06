@@ -19,10 +19,10 @@ export default function Result({ answers }) {
   const percentage = Math.round((score / total) * 100);
 
   const getMedal = () => {
-    if (percentage >= 90) return "🥇 Excellent!";
-    if (percentage >= 70) return "🥈 Great Job!";
-    if (percentage >= 50) return "🥉 Good Effort!";
-    return "📘 Keep Practicing!";
+    if (percentage >= 90) return "Excellent!";
+    if (percentage >= 70) return "Great Job!";
+    if (percentage >= 50) return "Good Effort!";
+    return "Keep Practicing!";
   };
 
   const getBarColor = () =>
@@ -57,7 +57,7 @@ export default function Result({ answers }) {
     >
       {/* Title */}
       <h2 className="text-3xl font-extrabold mb-8 text-center text-blue-700 tracking-wide">
-        🎉 Your Quiz Performance
+        Your Quiz Performance
       </h2>
 
       {/* Score Ring */}
@@ -152,7 +152,7 @@ export default function Result({ answers }) {
           onClick={downloadPDF}
           className="px-7 py-3 bg-blue-600 text-white text-lg font-semibold rounded-xl shadow hover:bg-blue-700 transition transform hover:scale-105"
         >
-          📄 Download PDF
+           Download PDF
         </button>
         <p className="text-xs text-gray-500 mt-2">(Auto download in 5 seconds)</p>
       </div>

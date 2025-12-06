@@ -11,7 +11,7 @@ export default function App() {
     <div className="max-w-4xl mx-auto mt-12 p-6">
 
       <h1 className="text-3xl font-extrabold text-center mb-8 text-blue-700 drop-shadow-sm">
-         Web Development Quiz — 50 Questions
+         Web Development Quiz — 30 Questions
       </h1>
 
       {!finished ? (
